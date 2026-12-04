@@ -40,7 +40,7 @@
     "@types/ws": "^8.5.13",
     "jsdom": "^28.1.0",
     "postcss": "^8.5.0",
-    "tailwindcss": "^4.1.14",
+    "tailwindcss": "^4.3.5",
     "typescript": "5.8.3",
     "vitest": "^4.0.18"
   }
