@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+title: "CONCORDIA Voice AI Mediation Prototype"
+type: software
+authors:
+  - given-names: Giulio
+    family-names: Catanzariti
+    affiliation: TACITUS
+    email: giulio@tacitus.me
+repository-code: "https://github.com/sargonxg/H2_CONCORDIA_GHACK_SUBMISSION"
+url: "https://github.com/sargonxg/H2_CONCORDIA_GHACK_SUBMISSION"
+
