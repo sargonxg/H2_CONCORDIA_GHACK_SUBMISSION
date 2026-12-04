@@ -6,6 +6,8 @@
 
 # CONCORDIA — voice-AI mediation prototype
 
+[Engineer tour](docs/TOUR.md) · offline teaching demo (`tacitus-demo/index.html`); not for deployment.
+
 <!-- tacitus-practical-entry -->
 ## Purpose, code and a playable introduction
 
