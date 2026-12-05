@@ -1,3 +1,7 @@
+> **RETIRED / ARCHIVING · December 2026:** CONCORDIA (H2) is a completed hackathon prototype retained for portfolio provenance only. It is **not** a current TACITUS product path. Prefer [PRAXIS / App](https://app.tacitus.me/) and the [inspectable advantage matrix](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md). See [TACITUS_RETIREMENT.md](TACITUS_RETIREMENT.md), [docs/ADVANTAGE.md](docs/ADVANTAGE.md), [docs/TOUR.md](docs/TOUR.md).
+
+> **Security:** Dependabot reports on the order of **~113** open advisories (Next.js and related pins). **Do not deploy.** Do not upgrade Next dependencies in this archive pass. No SPDX LICENSE is granted here unless a LICENSE file is present — GitHub “None” detection is intentional reserved rights, not an invitation to invent one.
+
 > **Portfolio maintenance status · 12 November 2026:** historical/reference scope; no further independent product expansion is planned. [Current TACITUS research workspace](https://app.tacitus.me/). [Purpose, retained work, retirement gates and restoration](TACITUS_RETIREMENT.md). Repository archival is a separate checked operation; this notice alone does not claim it occurred.
 
 [Why this repo is retained](docs/ADVANTAGE.md)

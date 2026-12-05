@@ -1,3 +1,5 @@
+> **Status:** historical hackathon prototype; repository is being archived. Do not deploy.
+
 # Advantage (historical)
 
 CONCORDIA shows an early TACITUS-adjacent experiment: voice-assisted dialogue with structured review of context. It is retained to show product exploration history — **not** a deployable mediation product.
