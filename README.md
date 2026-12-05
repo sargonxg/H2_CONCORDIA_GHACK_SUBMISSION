@@ -1,5 +1,7 @@
 > **Portfolio maintenance status · 12 November 2026:** historical/reference scope; no further independent product expansion is planned. [Current TACITUS research workspace](https://app.tacitus.me/). [Purpose, retained work, retirement gates and restoration](TACITUS_RETIREMENT.md). Repository archival is a separate checked operation; this notice alone does not claim it occurred.
 
+[Why this repo is retained](docs/ADVANTAGE.md)
+
 [Engineer tour](docs/TOUR.md)
 
 > **Security status:** this hackathon prototype pins older dependencies (for example Next.js, undici and protobufjs) that have open Dependabot advisories. It is not maintained and should not be deployed or exposed to real users as is. Dependabot security-update pull requests may be open; review them before any reuse.
